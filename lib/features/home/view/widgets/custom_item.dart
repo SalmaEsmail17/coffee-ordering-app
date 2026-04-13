@@ -34,7 +34,7 @@ class CustomItem extends StatelessWidget {
                   borderRadius: BorderRadius.circular(12),
                 ),
                 child: Hero(
-                  tag: item.image,
+                  tag: item.id,
                   child: Image.asset(item.image, fit: BoxFit.cover),
                 ),
               ),

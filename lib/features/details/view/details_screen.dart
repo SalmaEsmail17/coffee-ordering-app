@@ -65,7 +65,7 @@ class _DetailsScreenState extends State<DetailsScreen> {
                   child: ClipRRect(
                     borderRadius: BorderRadius.circular(16),
                     child: Hero(
-                      tag: widget.item.image,
+                      tag: widget.item.id,
                       child: Image.asset(widget.item.image, fit: BoxFit.cover),
                     ),
                   ),

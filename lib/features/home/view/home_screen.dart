@@ -136,7 +136,7 @@ class HomeScreen extends StatelessWidget {
                 decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(16),
                   image: DecorationImage(
-                    image: AssetImage("assets/Banner 1.png"),
+                    image: AssetImage("assets/Banner_1.png"),
                     fit: BoxFit.cover,
                   ),
                 ),

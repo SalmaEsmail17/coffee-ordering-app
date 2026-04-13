@@ -120,7 +120,7 @@ class _OrderScreenState extends State<OrderScreen> {
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
                 Hero(
-                  tag: widget.item.image,
+                  tag: widget.item.id,
                   child: Image.asset(widget.item.image, width: 60, height: 60),
                 ),
                 SizedBox(width: 16),
